@@ -1,6 +1,6 @@
 schema_version: 1
 target:
-  namespace: papa-trackb
+  namespace: pressure-service
   deployment: pressure-service
   container: server
 kubernetes:
