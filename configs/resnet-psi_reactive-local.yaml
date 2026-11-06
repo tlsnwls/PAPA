@@ -1,0 +1,39 @@
+schema_version: 1
+target:
+  namespace: resnet-app
+  deployment: resnet-inference
+  container: inference
+kubernetes:
+  auth: kubeconfig
+  timeout_seconds: 5
+telemetry:
+  prometheus_url: http://127.0.0.1:9090
+  timeout_seconds: 5
+  window_seconds: 60
+  max_sample_age_seconds: 30
+  mode: matched-experiment
+  metric_labels: {}
+pressure:
+  ema_half_life_seconds: 40
+prediction: {}
+policy:
+  type: psi_reactive
+  pressure_threshold: 0.24
+  cpu_target_utilization: 0.80
+scaling:
+  min_replicas: 1
+  max_replicas: 4
+  scale_up_step: 1
+  scale_down_step: 1
+  downscale_stabilization_seconds: 300
+runtime:
+  cadence_seconds: 20
+  max_gap_seconds: 30
+  max_observation_seconds: 15
+  max_held_history_steps: 3
+  new_pod_settling_seconds: 60
+  warmup_seconds: 120
+  dry_run: true
+  status_file: ../run/resnet-psi-reactive-status.json
+  health_host: 127.0.0.1
+  health_port: 0
