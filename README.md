@@ -52,10 +52,10 @@ applications and original experiment runner are separate.
 
 ## Related repositories
 
-- [PAPA-Benchmarks](https://github.com/tlsnwls/PAPA-Benchmarks) (private):
+- [PAPA-Benchmarks](https://github.com/tlsnwls/PAPA-Benchmarks):
   Source code and Kubernetes deployment manifests for ResNet-app and
   pressure-service, the two applications used to evaluate PAPA.
-- [PAPA-datasets](https://github.com/tlsnwls/PAPA-datasets) (public):
+- [PAPA-datasets](https://github.com/tlsnwls/PAPA-datasets):
   CPU PSI, resource usage, and service performance measurements from the
   single-node contention, fixed-replica, and closed-loop experiments.
   Each dataset includes documentation for its files and columns.
