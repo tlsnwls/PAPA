@@ -1,5 +1,7 @@
 # PAPA: Pressure-Aware Pod Autoscaling
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25741655.svg)](https://doi.org/10.5281/zenodo.25741655)
+
 PAPA uses Linux Pressure Stall Information (PSI) to decide when to scale a Kubernetes service. CPU PSI measures the fraction of time that tasks spend waiting for CPU time. The controller smooths each replica's pressure measurements separately and uses the highest smoothed value as the service pressure.
 
 PAPA-Reactive adds a replica when observed pressure reaches the threshold and the scaling rules permit an increase. PAPA-Proactive applies the same threshold to a forecast, so it can request a replica before the observed pressure reaches that level. Both strategies use observed pressure for scale-in. CPU throttling is an additional input to the forecast.
