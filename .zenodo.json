@@ -1,0 +1,23 @@
+{
+  "title": "PAPA: Pressure-Aware Pod Autoscaling for Kubernetes",
+  "creators": [
+    {
+      "name": "Shin, Woojin",
+      "affiliation": "Hanyang University"
+    }
+  ],
+  "description": "PAPA is a Kubernetes controller that uses Linux Pressure Stall Information (PSI) to scale a service. PAPA-Reactive uses observed CPU pressure to decide when to add a replica. PAPA-Proactive forecasts the same signal from recent pressure and CPU throttling measurements. CPU-Reactive provides a utilization-based comparison under the same scaling rules.\n\nThis release contains the refactored controller, fitted pressure predictors and example configurations for Pressure-service and ResNet-app. The Pressure-service configuration supports the 20-second predictor. The original Pressure-service experiments used a separate experiment runner.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "keywords": [
+    "Kubernetes",
+    "pod autoscaling",
+    "Pressure Stall Information",
+    "CPU pressure",
+    "predictive autoscaling",
+    "cloud computing"
+  ]
+}
